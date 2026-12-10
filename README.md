@@ -1,25 +1,23 @@
-# Krithika D — Portfolio Website
+# Krithika D — Professional Portfolio
 
-A responsive, light-themed personal portfolio built with HTML, CSS, and JavaScript. It presents a combined software-development, AI/QA, and business-analysis profile.
+A responsive dark-theme portfolio built with HTML, CSS and JavaScript.
+
+## Files
+- `index.html` — portfolio content
+- `style.css` — responsive styling
+- `script.js` — mobile navigation and footer year
+- `assets/profile.jpg` — profile photograph
+- `assets/Krithika_D_Resume.pdf` — downloadable resume
 
 ## Preview locally
-1. Download and extract the ZIP.
-2. Open `index.html` in a browser, or open the folder in VS Code and use Live Server.
+Open `index.html` in a browser, or open this folder in VS Code and use Live Server.
 
-## Before publishing
-- Confirm the work dates and role descriptions, especially the BPCL end date.
-- Add a PDF resume and change the header Resume link from `#contact` to the PDF filename (for example `resume.pdf`).
-- Replace the portrait placeholder if desired.
-- Add direct project repository/demo URLs where available; the current personal-project link points to your GitHub profile.
-- Only retain work-project descriptions you are permitted to share publicly.
+The Resume / Download CV buttons use the HTML `download` attribute and download the included PDF to the visitor's device.
 
 ## Publish with GitHub Pages
-1. Sign in to GitHub and create a new public repository named `krithika-portfolio` (or another name you prefer).
-2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-5. Wait for GitHub Pages to publish and show the site URL.
+1. Upload all files and the `assets` folder to the root of `krithika-portfolio`.
+2. In GitHub, open Settings → Pages.
+3. Choose Deploy from a branch, select `main` and `/(root)`, then Save.
+4. Wait for GitHub Pages to publish the website.
 
-If you name the repository `krithi3502.github.io`, GitHub Pages can use it as your account's root site.
-
-This is a static website; it does not need a backend. Google Fonts requires an internet connection, while the layout and content are local files.
+Review all public project descriptions before publishing, and only include client details you are permitted to disclose.
